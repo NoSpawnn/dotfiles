@@ -189,6 +189,8 @@
         [window_role="^(pop-up|bubble|dialog)$"] $float
 
         [title="(?:Open|Save) (?:File|Folder|As)"] $float_center
+        [title="File Operation Progress" app_id="thunar"] $float_center
+
         [title="Picture-in-Picture"] $float_center; sticky enable; inhibit_idle open; resize set width 30ppt height 30ppt
         [app_id="org.pulseaudio.pavucontrol"] $float_center
         [app_id="bitwarden"] $float_center
