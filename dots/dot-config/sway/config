@@ -277,5 +277,11 @@
             inactive_workspace $bar_color_inactive_workspace
         }
     }
+#
+# Startup apps:
+#
+    exec {
+        bitwarden
+    }
 
 include /etc/sway/config.d/*
