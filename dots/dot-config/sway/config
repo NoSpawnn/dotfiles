@@ -198,9 +198,9 @@
         # dont know if this one actually works...
         [class="steam" title="notificationtoasts"] floating enable; move position 100%-w-10 100%-h-10
         [class="steam"] floating enable;
-        [class="steam_app.*"] inhibit_idle focus; border none
-        [instance="steam_app.*"] inhibit_idle focus; border none
-        [class="steam_app.*"] move scratchpad
+        [class="(?:steam_app.*|ck3)"] inhibit_idle focus; border none
+        [instance="(?:steam_app.*|ck3)"] inhibit_idle focus; border none
+        [class="(?:steam_app.*|ck3)"] move scratchpad
 
         [shell="xwayland"] title_format "%title [XWayland]"
     }
@@ -211,8 +211,7 @@
         $mod+Shift+minus move scratchpad
         $mod+minus       scratchpad show
 
-        # this does technically mean i can only nicely play 1 game at a time, oh no
-        $mod+g [class="steam_app.*"] scratchpad show
+        $mod+g [class="(?:steam_app.*|ck3)"] scratchpad show
     }
 #
 # Resizing containers:
