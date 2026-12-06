@@ -32,6 +32,9 @@
         "org.signal.Signal"
         "dev.vencord.Vesktop"
         "com.orcaslicer.OrcaSlicer"
+        "org.freecad.FreeCAD"
+        "org.blender.Blender"
+        "org.onlyoffice.desktopeditors"
       ];
 
       overrides.settings = {
